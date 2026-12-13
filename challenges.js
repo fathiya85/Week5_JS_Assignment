@@ -20,6 +20,11 @@ const fruits = ["apple", "banana", "orange"];
 
 // ✍️ Solve it here ✍️
 
+fruits.push("mango");
+fruits.shift();
+console.log(fruits);
+console.log(fruits.length);
+
 
 
 
@@ -39,6 +44,9 @@ const cities = ["Mogadishu", "Hargeisa", "Bosaso", "Garowe"];
 
 // ✍️ Solve it here ✍️
 
+cities.forEach((city, index) => {
+  console.log(`${index + 1}. ${city}`);
+});
 
 
 
@@ -52,7 +60,14 @@ const cities = ["Mogadishu", "Hargeisa", "Bosaso", "Garowe"];
    ------------------------------------------------------------ */
 
 // ✍️ Solve it here ✍️
-
+const student = {
+  name: "Fariha",
+  age: 20,
+  isEnrolled: true
+};
+console.log(student.name);
+student.age = student.age + 1;
+console.log(student);
 
 
 
@@ -73,7 +88,9 @@ const students = [
 
 // ✍️ Solve it here ✍️
 
-
+students.forEach((s) => {
+  console.log(`${s.name} scored ${s.score}`);
+});
 
 
 /* ------------------------------------------------------------
@@ -84,3 +101,9 @@ const students = [
    ------------------------------------------------------------ */
 
 // ✍️ Stretch: solve it here ✍️
+
+students.forEach((s) => {
+  if (s.score >= 70) {
+    console.log(s.name);
+  }
+});
